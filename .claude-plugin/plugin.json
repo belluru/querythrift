@@ -1,0 +1,15 @@
+{
+  "name": "querythrift",
+  "displayName": "QueryThrift",
+  "version": "1.0.0",
+  "description": "Reviews BigQuery SQL for wasted cost and slow patterns, such as full scans, missed partition filters, and exploding joins, then suggests a rewrite that returns the same results.",
+  "author": {
+    "name": "belluru",
+    "url": "https://github.com/belluru"
+  },
+  "homepage": "https://github.com/belluru/querythrift",
+  "repository": "https://github.com/belluru/querythrift",
+  "license": "MIT",
+  "keywords": ["bigquery", "sql", "cost", "performance", "query-review"],
+  "privacyPolicyUrl": "https://github.com/belluru/querythrift#privacy"
+}
